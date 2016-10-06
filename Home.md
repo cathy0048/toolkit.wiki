@@ -4,15 +4,15 @@ Welcome to the toolkit wiki!
 
 将数组或arraylist转化为字符串，并以某个字符分隔
 //设置分阶段价格，并转化成字符串，用，分割
-ArrayList stepPriceList =  new ArrayList<String>();
+`ArrayList stepPriceList =  new ArrayList<String>();
 for(int stepNo = 1; stepNo <= stepCount;stepNo++){
     stepPriceList.add(stepNo + ":10000");
 }
-String something = StringUtil.join(stepPriceList.iterator(), ',');
+String something = StringUtil.join(stepPriceList.iterator(), ',');`
 
 
 获取url中的参数
-`package com.taobao.daogoubao.helper;
+package com.taobao.daogoubao.helper;
 
 
 import java.net.MalformedURLException;
@@ -47,11 +47,5 @@ public final class URLParser {
         } catch (MalformedURLException e) {
             throw new IllegalArgumentException("error when parse " + url,e);
         }
-    }
-
-    public static void main(String[] args) {
-        String url = "http://h5.m.taobao.com/cart/order.html?cartIds=279966471737&buyNow=false&hybrid=true&exParams=%7B%22o2oDeliveryType%22%3A%22inshop%22%2C%22o2o%22%3A%22crm%22%7D";
-        parse(url);
-    }
+    }   
 }
-`
