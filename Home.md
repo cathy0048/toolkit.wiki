@@ -49,3 +49,13 @@ public final class URLParser {
         }
     }   
 }
+
+
+3.json字符串，增加一个新的键值对
+ String url = " http://buy.m.tmall.com/order/confirmOrderWap.htm?buyNow=true&quantity=1&itemId=534972732188&skuId=3193117520019&exParams={\"fromO2O\":\"1\",\"o2oKey\":\"fbb516e42c84c983bed478ec5209a11f\"}";
+        Map<String,String> urlParams = URLParser.parse(url);
+        JSONObject exJSONObject = JSON.parseObject(urlParams.get("exParams"));
+        exJSONObject.put("buyFrom","tmall_h5_detail");
+        System.out.println(exJSONObject.toString());
+
+打印结果：{"buyFrom":"tmall_h5_detail","fromO2O":"1","o2oKey":"fbb516e42c84c983bed478ec5209a11f"}
