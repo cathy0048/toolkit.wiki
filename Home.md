@@ -59,3 +59,9 @@ public final class URLParser {
         System.out.println(exJSONObject.toString());
 
 打印结果：{"buyFrom":"tmall_h5_detail","fromO2O":"1","o2oKey":"fbb516e42c84c983bed478ec5209a11f"}
+
+
+4.对于从url中获取的经过编码的参数值要反解,如：exParams=%7B%22fromO2O%22%3A%221%22%2C%22o2oKey%22%3A%22dc6d495385c158e6448c62d70d52c0de%22%7D
+URLDecoder.decode(exParams,"UTF-8")
+
+结果为：{"buyFrom":"tmall_h5_detail","fromO2O":"1","o2oKey":"fbb516e42c84c983bed478ec5209a11f"}
